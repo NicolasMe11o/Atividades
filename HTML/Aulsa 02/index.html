@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AULA 02
+    </title>
+</head>
+<body>
+   <div class="form">
+    Nome: <input type="text" placeholder="Digite seu nome"><br>
+    E-mail: <input type="email" placeholder="Digite seu e-mail"><br>
+    Idade: <input type="number" placeholder="Digite sua idade"><br>
+    Nascimento: <input type="date" placeholder="Digite sua data"><br>
+    Senha: <input type="password" placeholder="Digite sua senha"><br>
+    Curso: <input type="text" placeholder="Digite seu Curso"><br>
+    <div class="botao" onclick="enviar()">Enviar</div>
+   </div>
+</body>
+
+<form action="/cadastro" method="post">
+    <label for="nome">Nome completo</label>
+    <input type="text" id="nome" name="nome">
+
+    <fieldset>
+        <legend>Turno</legend>
+        <input type="radio" id="m" name="turno" value="manha">
+        <label for="m">manha</label>
+        <input type="radio" id="n" name="turno" value="noite" checked>
+        <label for="n">Noite</label>
+    </fieldset>
+
+    <fieldset>
+    <legend>Interesses</legend>
+    <input type="checkbox" id="html" name="int" value="html">
+    <label for="a">HTML</label>
+    <input type="checkbox" id="css" name="int" value="css">
+    <label for="a">CSS</label>
+   </fieldset>
+
+   <fieldset>
+    <legend>Curso</legend>
+    <input type="checkbox" id="ads" name="int" value="ads">
+    <label for="a">ADS</label>
+    <input type="checkbox" id="eng" name="int" value="engenharia">
+    <label for="a">ENGENHARIA</label>
+    <input type="checkbox" id="cc" name="int" value="cc">
+    <label for="a">CC</label>
+   </fieldset>
+<br>
+
+<fieldset>
+<legend>Dados Pessoais</legend>
+
+<label for="nome">Nome Completo</label>
+<input type="text" id="nome" name="nome"
+        maxlength="80" required autocomplete="name">
+<br>
+
+<label for="email">E-mail</label>
+<input type="email" id="email" name="email"
+        required autocomplete="email">
+
+<label for="idade">Idade</label>
+<input type="number" id="idade" name="idade"
+        min="16" max="99" step="1" required>
+<br>
+
+<label for="nasc">Data de Nascimento</label>
+<input type="date" id="nasc" name="nasc"
+        min="1920-01-01" max="2010-12-31" required>
+<br>
+
+<label for="senha">Senha</label>
+<input type="password" id="senha" name="senha"
+        minlength="8" required autocomplete="new-password">
+
+</fieldset>
+
+<fieldset>
+<legend>Curso e observacoes</legend>
+
+<label for="curso">Curso</label>
+<select name="curso" id="curso" required>
+<option value="Selecione..."></option>
+<option value="ads">Analise e Desenvolvimento de Sistemas</option>
+<option value="cc">Ciencia da Computação</option>
+<option value="eng">Engenharia de Software</option>
+</select>
+
+</fieldset>
+<button type="submit">Cadastrar</button>
+</form>
+</html>
