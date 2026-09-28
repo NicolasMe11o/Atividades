@@ -1,0 +1,8 @@
+ h2, h3 {color: rgb(115, 255, 0);font-style: italic;}
+
+thead {color: rgb(253, 253, 253);background-color: blue;}
+body {
+    background-color: #ffffff;
+}
+
+.texto {background-color: rgb(201, 207, 173);
